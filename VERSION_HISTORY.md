@@ -379,3 +379,7 @@ The binary is copied byte-for-byte from the locally retained RESUME-05 artifact.
 ## 2026-12-11 — GOHO Bennu TinyUSB 0.3.5-B02 TEST
 
 Admin-only standard USB2 candidate for hardware acceptance. Digital mode, 48 kHz UAC2, CDC and MIDI. Existing RESUME-05 rollback remains available.
+
+## 2026-12-11 — GOHO Bennu 0.3.5-B03 TEST
+
+B03 is the standard Bennu TinyUSB UAC2 candidate in the administrator catalog. B02 and RESUME-05 remain separate rollback choices under GOHO Bennu. The prior 0.3.4 Bennu and Bennu EX releases and B01 diagnostic are archive only. Their binaries and checksums remain in this repository.
