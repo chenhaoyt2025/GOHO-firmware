@@ -89,3 +89,12 @@ Bennu v0.3.3, Bennu EX v0.3.3, Pluto v0.2.3, Rhea v0.2.3 and Eris v0.1.7 include
 ## GOHO WS2812B startup and version display update (2026-11-17)
 
 Bennu v0.3.4, Bennu EX v0.3.4, Pluto v0.2.4, Rhea v0.2.4 and Eris v0.1.8 contain the shared startup LED correction: LEDs 1–8 accumulate in rainbow order over the existing chase duration; firmware version digits display MAJOR, MINOR, PATCH, with red/green/blue count indications and one all-white pulse for each zero. All five application images are clean H743 builds and remain TEST pending physical board verification. The four GOHO Bootloader variants were also clean-built; each BIN/HEX matched its currently archived version byte for byte, so no duplicate Bootloader release was created.
+
+
+## GOHO Bennu 0.3.5-B01 diagnostic candidate
+
+- TEST-only A/B/C USB Audio sample-continuity diagnostic image, based on the Bennu 0.3.5 line.
+- BIN/HEX: `bennu/GOHO-BENNU-v0.3.5-B01-TEST.bin` and `.hex`; application address `0x08020000`.
+- This image is not the current/default recommendation and has not been flashed to hardware.
+- The manifest marks it `application-test` and `adminOnly`; the GOHO Web firmware catalog must add explicit admin gating and render `displayVersion` before offering it in the administrator test list.
+- SHA-256 and exact source/build provenance are recorded in `firmware-manifest.json` and `SHA256SUMS.txt`.

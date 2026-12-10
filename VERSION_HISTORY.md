@@ -357,3 +357,12 @@ All four Bootloader variants were also rebuilt clean. Their BIN and HEX files ma
 | GOHO Bennu EX | v0.3.5 | TEST | `bennu/GOHO-BENNU-EX-v0.3.5-TEST.bin`, `.hex` | Same first-boot correction; existing USB1-only EX routing retained. Clean H743 build. Hardware retest pending. |
 
 The active Bennu archive retains v0.3.4 and v0.3.5; v0.3.3 files were removed from the current download tree and remain recoverable in Git history. Exact sizes and SHA-256 values are in `firmware-manifest.json` and `SHA256SUMS.txt`.
+
+
+## 2026-12-11 — GOHO Bennu 0.3.5-B01 USB Audio sample trace
+
+| Product | Version | Status | BIN | Size | SHA-256 |
+|---|---|---|---|---:|---|
+| GOHO Bennu | 0.3.5-B01 | TEST / admin test candidate | `bennu/GOHO-BENNU-v0.3.5-B01-TEST.bin` | 367100 | `cf48498eb1bd9b1c151b7bb6df87cb830fe6775a81a0695d6a8d87a129706d34` |
+
+The candidate retains the RESUME-05 asynchronous Capture synchronization and adds opt-in device-side A/B/C trace capture. It is not hardware-tested, not default, and requires the GOHO Web admin-only catalog integration before online flashing. The current v0.3.5 download entry remains unchanged.
