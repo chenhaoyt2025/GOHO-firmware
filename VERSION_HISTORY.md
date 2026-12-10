@@ -375,3 +375,7 @@ The candidate retains the RESUME-05 asynchronous Capture synchronization and add
 | GOHO Bennu | 0.3.4 | RESUME-05 Rollback | TEST / admin-only rollback | `bennu/GOHO-BENNU-v0.3.4-RESUME05-ROLLBACK.bin` | 359092 | `52c080acf6dff701547296536902e84198d9c34ec08a8f75001a48f7a7db1478` |
 
 The binary is copied byte-for-byte from the locally retained RESUME-05 artifact. Its internal version is unchanged. This rollback image is isolated from the default user firmware list; it is offered only in administrator mode and is not recommended as the current release.
+
+## 2026-12-11 — GOHO Bennu TinyUSB 0.3.5-B02 TEST
+
+Admin-only standard USB2 candidate for hardware acceptance. Digital mode, 48 kHz UAC2, CDC and MIDI. Existing RESUME-05 rollback remains available.

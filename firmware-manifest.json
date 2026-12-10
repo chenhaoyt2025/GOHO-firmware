@@ -1154,6 +1154,32 @@
       "productId": 11,
       "usbPort": "USB2 OTG_HS Full-Speed PHY on PB14/PB15; CDC, Audio and MIDI; USB1 uninitialized",
       "notes": "Administrator-only rollback copy of the exact RESUME-05 image whose SHA-256 matches the owner-tested local BIN. Internal firmware version remains 0.3.4; RESUME-05 is archive/display labeling only. Rollback-only, not default or recommended. No HEX file is offered."
+    },
+    {
+      "id": "goho-bennu-0-3-5-b02-test-bin",
+      "name": "GOHO Bennu TinyUSB",
+      "version": "0.3.5",
+      "displayVersion": "0.3.5-B02",
+      "releaseLabel": "B02",
+      "file": "bennu/GOHO-BENNU-v0.3.5-B02-TEST.bin",
+      "format": "bin",
+      "type": "application-test",
+      "status": "TEST",
+      "adminOnly": true,
+      "default": false,
+      "recommended": false,
+      "sizeBytes": 343088,
+      "sha256": "f6cc57a6b62a9de551f71bc15c71e522bebade6c5c0e220a33dc2f3305b1d858",
+      "buildDate": "2026-12-11",
+      "flashAddress": "0x08020000",
+      "buildTarget": "STM32H743",
+      "toolchain": "GNU Arm Embedded Toolchain 10.3.1 via DaisyToolchain 0.2.0",
+      "sourceRevision": "669b1263e99998314854b4870c185e080ffa66b6",
+      "buildDirectory": "build/verify-tiny/",
+      "buildTargetName": "goho_bennu_0.3.5-B02",
+      "productId": 11,
+      "usbPort": "USB2 OTG_HS Full-Speed PHY on PB14/PB15; CDC, Audio and MIDI; USB1 uninitialized",
+      "notes": "TinyUSB UAC2 full duplex 48 kHz Digital, standard Bennu USB2. Owner hardware acceptance pending. MIT notices in licenses/bennu-tinyusb/."
     }
   ]
 }
