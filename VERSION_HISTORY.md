@@ -366,3 +366,12 @@ The active Bennu archive retains v0.3.4 and v0.3.5; v0.3.3 files were removed fr
 | GOHO Bennu | 0.3.5-B01 | TEST / admin test candidate | `bennu/GOHO-BENNU-v0.3.5-B01-TEST.bin` | 367100 | `cf48498eb1bd9b1c151b7bb6df87cb830fe6775a81a0695d6a8d87a129706d34` |
 
 The candidate retains the RESUME-05 asynchronous Capture synchronization and adds opt-in device-side A/B/C trace capture. It is not hardware-tested, not default, and requires the GOHO Web admin-only catalog integration before online flashing. The current v0.3.5 download entry remains unchanged.
+
+
+## 2026-12-11 — GOHO Bennu RESUME-05 hardware-tested rollback archive
+
+| Product | Internal version | Catalog label | Status | BIN | Size | SHA-256 |
+|---|---|---|---|---|---:|---|
+| GOHO Bennu | 0.3.4 | RESUME-05 Rollback | TEST / admin-only rollback | `bennu/GOHO-BENNU-v0.3.4-RESUME05-ROLLBACK.bin` | 359092 | `52c080acf6dff701547296536902e84198d9c34ec08a8f75001a48f7a7db1478` |
+
+The binary is copied byte-for-byte from the locally retained RESUME-05 artifact. Its internal version is unchanged. This rollback image is isolated from the default user firmware list; it is offered only in administrator mode and is not recommended as the current release.

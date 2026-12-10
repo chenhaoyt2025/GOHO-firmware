@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-19",
+  "generatedAt": "2026-12-11",
   "bootloaders": [
     {
       "id": "goho-bootloader-duo-512-v1.0.7-test-bin",
@@ -1129,6 +1129,31 @@
       "productId": 12,
       "usbPort": "USB1 OTG_FS on PA11/PA12; CDC, Audio and MIDI; USB2 uninitialized",
       "notes": "First-boot correction: absent or invalid Bennu settings now use safe defaults in RAM and continue normal processor startup instead of entering the factory LED/audio test loop. CDC factory diagnostic commands remain available. Clean STM32H743 build; no physical-board validation; TEST only."
+    },
+    {
+      "id": "goho-bennu-resume05-rollback-bin",
+      "name": "GOHO Bennu RESUME-05 Rollback",
+      "version": "0.3.4",
+      "displayVersion": "RESUME-05 Rollback · v0.3.4",
+      "file": "bennu/GOHO-BENNU-v0.3.4-RESUME05-ROLLBACK.bin",
+      "format": "bin",
+      "type": "application-test",
+      "status": "TEST",
+      "adminOnly": true,
+      "default": false,
+      "recommended": false,
+      "sizeBytes": 359092,
+      "sha256": "52c080acf6dff701547296536902e84198d9c34ec08a8f75001a48f7a7db1478",
+      "buildDate": "2026-12-10",
+      "flashAddress": "0x08020000",
+      "buildTarget": "STM32H743",
+      "toolchain": "GNU Arm Embedded Toolchain 10.3.1 via DaisyToolchain 0.2.0",
+      "sourceRevision": "GOHO-eurorack base commit 644148092bdaf637fd38a70771e7b7500624e76f plus Bennu first-boot working-tree source goho_modules/bennu/bennu_app.cc SHA-256 58b0d7d66bfb4f36e7ae4737201ad1d02b9a38e7777578c025bb4a0723664971.",
+      "buildDirectory": "GOHO-eurorack/build/goho-usb-audio-001/resume-05/",
+      "buildTargetName": "goho_bennu_usb_audio_sync",
+      "productId": 11,
+      "usbPort": "USB2 OTG_HS Full-Speed PHY on PB14/PB15; CDC, Audio and MIDI; USB1 uninitialized",
+      "notes": "Administrator-only rollback copy of the exact RESUME-05 image whose SHA-256 matches the owner-tested local BIN. Internal firmware version remains 0.3.4; RESUME-05 is archive/display labeling only. Rollback-only, not default or recommended. No HEX file is offered."
     }
   ]
 }

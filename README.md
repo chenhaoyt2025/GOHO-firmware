@@ -98,3 +98,14 @@ Bennu v0.3.4, Bennu EX v0.3.4, Pluto v0.2.4, Rhea v0.2.4 and Eris v0.1.8 contain
 - This image is not the current/default recommendation and has not been flashed to hardware.
 - The manifest marks it `application-test` and `adminOnly`; the GOHO Web firmware catalog must add explicit admin gating and render `displayVersion` before offering it in the administrator test list.
 - SHA-256 and exact source/build provenance are recorded in `firmware-manifest.json` and `SHA256SUMS.txt`.
+
+
+## GOHO Bennu RESUME-05 rollback image
+
+The administrator-only test catalog includes the byte-preserved RESUME-05 image that the owner hardware-tested as a working audio rollback baseline. Its internal firmware version remains **0.3.4**; “RESUME-05 Rollback” is only its archive label. It is not a current/default recommendation. The online catalog verifies size and SHA-256 before copying it to the GOHO UPDATE virtual disk.
+
+- File: `bennu/GOHO-BENNU-v0.3.4-RESUME05-ROLLBACK.bin`
+- Size: `359092` bytes
+- SHA-256: `52c080acf6dff701547296536902e84198d9c34ec08a8f75001a48f7a7db1478`
+- Application address: `0x08020000`
+- Catalog visibility: `application-test`, `adminOnly: true`, `default: false`, `recommended: false`
