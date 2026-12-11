@@ -392,3 +392,15 @@ B04 is a standard Bennu administrator candidate. AUTO waits for continuous USB p
 ## 2026-12-11 — GOHO Bennu 0.3.5-B05 TEST
 
 B05 is an admin-only UAC2 candidate with independent Playback and Capture Audio Interface Collections. Capture-only selection is intended to leave Bennu AUTO Synth active; actual host enumeration and hardware acceptance are pending. B04, B02, and RESUME-05 rollback images remain archived and unchanged.
+
+
+## 2026-12-12 — GOHO standard TinyUSB 0.4.0B candidates
+
+| Product | Version | Status | Artifact | Notes |
+|---|---|---|---|---|
+| GOHO Bennu | 0.4.0B | TEST | `bennu/GOHO-BENNU-v0.4.0B.bin` | Clean H743 build from shared TinyUSB source; owner-reported standard module hardware acceptance. This version-label rebuild itself was not flashed. Admin test candidate. |
+| GOHO Pluto | 0.4.0B | TEST | `pluto/GOHO-PLUTO-v0.4.0B.bin` | Clean H743 build from shared TinyUSB source; owner-reported standard module hardware acceptance. This version-label rebuild itself was not flashed. Admin test candidate. |
+| GOHO Rhea | 0.4.0B | TEST | `rhea/GOHO-RHEA-v0.4.0B.bin` | Clean H743 build from shared TinyUSB source; owner-reported standard module hardware acceptance. This version-label rebuild itself was not flashed. Admin test candidate. |
+| GOHO Eris | 0.4.0B | TEST | `eris/GOHO-ERIS-v0.4.0B.bin` | Clean H743 build from shared TinyUSB source; owner-reported standard module hardware acceptance. This version-label rebuild itself was not flashed. Admin test candidate. |
+
+All four images use the shared GOHO CORE TinyUSB backend and retain the standard USB2 PB14/PB15 routing. Numerical protocol version remains 0.4.0; the firmware/CDC full label is 0.4.0B. Exact source revision, sizes, and SHA-256 values are in the manifest and checksum file.

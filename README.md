@@ -10,11 +10,11 @@ Versioned GOHO firmware images and release metadata. This repository contains fi
 | GOHO bootloader EX (768 KiB) | `GOHO-BOOTLOADEREX-v1.0.7-TEST` (`.bin`, `.hex`) | `GOHO-BOOTLOADEREX-v1.0.6-TEST` (`.bin`, `.hex`) | `0x08000000` | TEST |
 | GOHO 512 bootloader | `GOHO-BOOT-LOADER-512-v1.0.8-TEST` (`.bin`, `.hex`) | `GOHO-BOOT-LOADER-512-v1.0.7-TEST` (`.bin`, `.hex`) | `0x08000000` | TEST |
 | GOHO 512 EX bootloader | `GOHO-BOOT-LOADER-EX-512-v1.0.6-TEST` (`.bin`, `.hex`) | `GOHO-BOOT-LOADER-EX-512-v1.0.5-TEST` (`.bin`, `.hex`) | `0x08000000` | TEST |
-| GOHO Bennu | `GOHO-BENNU-v0.3.5-TEST` (`.bin`, `.hex`) | `GOHO-BENNU-v0.3.4-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
+| GOHO Bennu | `GOHO-BENNU-v0.4.0B` (`.bin`) | `GOHO-BENNU-v0.3.5-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST / admin-only candidate |
 | GOHO Bennu EX | `GOHO-BENNU-EX-v0.3.5-TEST` (`.bin`, `.hex`) | `GOHO-BENNU-EX-v0.3.4-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
-| GOHO Pluto | `GOHO-PLUTO-v0.2.4-TEST` (`.bin`, `.hex`) | `GOHO-PLUTO-v0.2.3-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
-| GOHO Rhea | `GOHO-RHEA-v0.2.4-TEST` (`.bin`, `.hex`) | `GOHO-RHEA-v0.2.3-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
-| GOHO Eris | `GOHO-ERIS-v0.1.8-TEST` (`.bin`, `.hex`) | `GOHO-ERIS-v0.1.7-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
+| GOHO Pluto | `GOHO-PLUTO-v0.4.0B` (`.bin`) | `GOHO-PLUTO-v0.2.4-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST / admin-only candidate |
+| GOHO Rhea | `GOHO-RHEA-v0.4.0B` (`.bin`) | `GOHO-RHEA-v0.2.4-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST / admin-only candidate |
+| GOHO Eris | `GOHO-ERIS-v0.4.0B` (`.bin`) | `GOHO-ERIS-v0.1.8-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST / admin-only candidate |
 | Plaits Plus | `PLAITS-PLUS-v0.1.1-TEST` (`.bin`, `.hex`) | `PLAITS-PLUS-v0.1.0-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
 | Rings Plus | `RINGS-PLUS-v0.1.1-TEST` (`.bin`, `.hex`) | `RINGS-PLUS-v0.1.0-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
 | Elements Plus | `ELEMENTS-PLUS-v0.1.1-TEST` (`.bin`, `.hex`) | `ELEMENTS-PLUS-v0.1.0-TEST` (`.bin`, `.hex`) | `0x08020000` | TEST |
@@ -96,7 +96,7 @@ Bennu v0.3.4, Bennu EX v0.3.4, Pluto v0.2.4, Rhea v0.2.4 and Eris v0.1.8 contain
 - TEST-only A/B/C USB Audio sample-continuity diagnostic image, based on the Bennu 0.3.5 line.
 - BIN/HEX: `bennu/GOHO-BENNU-v0.3.5-B01-TEST.bin` and `.hex`; application address `0x08020000`.
 - This image is not the current/default recommendation and has not been flashed to hardware.
-- The manifest marks it `application-test` and `adminOnly`; the GOHO Web firmware catalog must add explicit admin gating and render `displayVersion` before offering it in the administrator test list.
+- The B01 artifacts have been removed from the current manifest/tree as superseded intermediate images; their Git history remains intact. The current website catalog still needs the Web AI change documented in the TINYUSB-006 handoff before it can show application-test images to administrators.
 - SHA-256 and exact source/build provenance are recorded in `firmware-manifest.json` and `SHA256SUMS.txt`.
 
 
