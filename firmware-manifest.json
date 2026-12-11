@@ -1070,6 +1070,32 @@
       "productId": 11,
       "usbPort": "USB2 OTG_HS Full-Speed PHY on PB14/PB15; CDC, Audio and MIDI; USB1 uninitialized",
       "notes": "TinyUSB UAC2 48 kHz Digital. Clears stale playback state, preserves Insert source routing and reports mode/source via CDC. Hardware acceptance pending."
+    },
+    {
+      "id": "goho-bennu-0-3-5-b04-test-bin",
+      "name": "GOHO Bennu",
+      "version": "0.3.5",
+      "displayVersion": "0.3.5-B04",
+      "releaseLabel": "B04",
+      "file": "bennu/GOHO-BENNU-v0.3.5-B04-TEST.bin",
+      "format": "bin",
+      "type": "application-test",
+      "status": "TEST",
+      "adminOnly": true,
+      "default": false,
+      "recommended": false,
+      "sizeBytes": 343448,
+      "sha256": "7c3ea6f626e2ff74ec510da46ce01d339b0594f5eb51706bafd8f230c9244b62",
+      "buildDate": "2026-12-11",
+      "flashAddress": "0x08020000",
+      "buildTarget": "STM32H743",
+      "toolchain": "GNU Arm Embedded Toolchain 10.3.1 via DaisyToolchain 0.2.0",
+      "sourceRevision": "dfb6fab81f19d8ea65cea0229a7ae8e5dc8d8bea",
+      "buildDirectory": "build/tinyusb-003/b04/",
+      "buildTargetName": "goho_bennu_0.3.5-B04",
+      "productId": 11,
+      "usbPort": "USB2 OTG_HS Full-Speed PHY on PB14/PB15; CDC, Audio and MIDI; USB1 uninitialized",
+      "notes": "TinyUSB UAC2 48 kHz Digital. AUTO protects an already-running synth from short host probe streams until 6144 continuous frames. Hardware acceptance pending."
     }
   ]
 }

@@ -383,3 +383,7 @@ Admin-only standard USB2 candidate for hardware acceptance. Digital mode, 48 kHz
 ## 2026-12-11 — GOHO Bennu 0.3.5-B03 TEST
 
 B03 is the standard Bennu TinyUSB UAC2 candidate in the administrator catalog. B02 and RESUME-05 remain separate rollback choices under GOHO Bennu. The prior 0.3.4 Bennu and Bennu EX releases and B01 diagnostic are archive only. Their binaries and checksums remain in this repository.
+
+## 2026-12-11 — GOHO Bennu 0.3.5-B04 TEST
+
+B04 is a standard Bennu administrator candidate. AUTO waits for continuous USB playback before interrupting an active synth. Both rollback images remain available.
