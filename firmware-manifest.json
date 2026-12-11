@@ -1096,6 +1096,32 @@
       "productId": 11,
       "usbPort": "USB2 OTG_HS Full-Speed PHY on PB14/PB15; CDC, Audio and MIDI; USB1 uninitialized",
       "notes": "TinyUSB UAC2 48 kHz Digital. AUTO protects an already-running synth from short host probe streams until 6144 continuous frames. Hardware acceptance pending."
+    },
+    {
+      "id": "goho-bennu-0-3-5-b05-test-bin",
+      "name": "GOHO Bennu",
+      "version": "0.3.5",
+      "displayVersion": "0.3.5-B05",
+      "releaseLabel": "B05",
+      "file": "bennu/GOHO-BENNU-v0.3.5-B05-TEST.bin",
+      "format": "bin",
+      "type": "application-test",
+      "status": "TEST",
+      "adminOnly": true,
+      "default": false,
+      "recommended": false,
+      "sizeBytes": 343928,
+      "sha256": "fd436d5a57a21eb6a713ff26ac424791885df5ceac107609cddcb1a397b17b11",
+      "buildDate": "2026-12-11",
+      "flashAddress": "0x08020000",
+      "buildTarget": "STM32H743",
+      "toolchain": "GNU Arm Embedded Toolchain 10.3.1 via DaisyToolchain 0.2.0",
+      "sourceRevision": "0c728acbdca6dd1afea53e4191b5d94fe69eaca1",
+      "buildDirectory": "build/bennu-tinyusb-b05/",
+      "buildTargetName": "goho_bennu_0.3.5-B05",
+      "productId": 11,
+      "usbPort": "USB2 OTG_HS Full-Speed PHY on PB14/PB15; CDC, Audio and MIDI; USB1 uninitialized",
+      "notes": "TinyUSB UAC2 48 kHz Digital. Playback and Capture are independent Audio Interface Collections; Capture-only must preserve AUTO Synth, while actual Playback PCM remains an input. Admin-only TEST; hardware acceptance pending."
     }
   ]
 }

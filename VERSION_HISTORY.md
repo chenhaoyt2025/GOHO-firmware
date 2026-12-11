@@ -387,3 +387,8 @@ B03 is the standard Bennu TinyUSB UAC2 candidate in the administrator catalog. B
 ## 2026-12-11 — GOHO Bennu 0.3.5-B04 TEST
 
 B04 is a standard Bennu administrator candidate. AUTO waits for continuous USB playback before interrupting an active synth. Both rollback images remain available.
+
+
+## 2026-12-11 — GOHO Bennu 0.3.5-B05 TEST
+
+B05 is an admin-only UAC2 candidate with independent Playback and Capture Audio Interface Collections. Capture-only selection is intended to leave Bennu AUTO Synth active; actual host enumeration and hardware acceptance are pending. B04, B02, and RESUME-05 rollback images remain archived and unchanged.
