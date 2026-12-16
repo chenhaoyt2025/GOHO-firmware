@@ -404,3 +404,16 @@ B05 is an admin-only UAC2 candidate with independent Playback and Capture Audio 
 | GOHO Eris | 0.4.0B | TEST | `eris/GOHO-ERIS-v0.4.0B.bin` | Clean H743 build from shared TinyUSB source; owner-reported standard module hardware acceptance. This version-label rebuild itself was not flashed. Admin test candidate. |
 
 All four images use the shared GOHO CORE TinyUSB backend and retain the standard USB2 PB14/PB15 routing. Numerical protocol version remains 0.4.0; the firmware/CDC full label is 0.4.0B. Exact source revision, sizes, and SHA-256 values are in the manifest and checksum file.
+
+
+## 2026-12-16 — GOHO Bennu DFU Combo (TEST)
+
+| Product | Version | Status | Artifacts | Notes |
+|---|---|---|---|---|
+| Standard GOHO Bennu DFU Combo | B06 + RAM768 Duo bootloader 1.1.0 (ID 1) | TEST | [HEX](bennu/dfu-combo/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.hex) · [BIN](bennu/dfu-combo/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.bin) · [Artifact manifest](bennu/dfu-combo/manifest.json) | Packaged 2026-12-16 from existing verified images; no rebuild or hardware flash test. Not a default firmware. |
+
+For **STM32 ROM DFU on USB1** only, not the USB2 virtual disk. Prefer HEX;
+if using the BIN, its base address is \`0x08000000\`. The image ends at
+\`0x08075AB7\`; it does not include settings at \`0x081E0000–0x081FFFFF\`.
+**Do not use full-chip erase.** Existing application and bootloader selections
+and the web firmware catalog are unchanged.

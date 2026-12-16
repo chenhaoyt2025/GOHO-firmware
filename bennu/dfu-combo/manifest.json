@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "GOHO Bennu DFU Combo",
+  "version": "0.4.0-B06",
+  "type": "dfu-combo",
+  "status": "TEST",
+  "buildDate": "2026-12-16",
+  "packagedAt": "2026-12-16T15:49:00+08:00",
+  "default": false,
+  "recommended": false,
+  "hardwareTested": false,
+  "webCatalog": false,
+  "target": "STM32H743, standard Bennu (not EX)",
+  "flashAddress": "0x08000000",
+  "dfuPort": "USB1, STM32 ROM DFU (PA11/PA12)",
+  "updater": "ROM DFU only; not an MSC virtual-disk application update",
+  "bootloader": {
+    "version": "1.1.0",
+    "variant": "RAM768 Duo",
+    "id": 1,
+    "flashStart": "0x08000000",
+    "flashEndInclusive": "0x0801FFFF",
+    "sha256": "8781a3307a10ee2fcd788eee4d75537431d2068001bfb8696c95bb8ca3e86223"
+  },
+  "application": {
+    "version": "0.4.0-B06",
+    "flashStart": "0x08020000",
+    "flashEndInclusive": "0x08075AB7",
+    "sha256": "c05943007ccea129f3e778563f2854f7ce2f920906e69b35e9329bc057607588"
+  },
+  "excludedSettings": {
+    "start": "0x081E0000",
+    "endInclusive": "0x081FFFFF"
+  },
+  "erasePolicy": "Do not use full-chip erase. Program only the covered application and bootloader sectors.",
+  "licenses": [
+    "licenses/bennu-tinyusb/TinyUSB.txt",
+    "licenses/bennu-tinyusb/libDaisy.txt"
+  ],
+  "artifacts": [
+    {
+      "file": "bennu/dfu-combo/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.bin",
+      "format": "bin",
+      "sizeBytes": 481976,
+      "sha256": "932eedcf92f3df486b47f49571261be857da3bf1fcfcd31c6333fe3617eed0c6"
+    },
+    {
+      "file": "bennu/dfu-combo/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.hex",
+      "format": "hex",
+      "sizeBytes": 1325600,
+      "sha256": "58c012b7cb5ad1df435241e6619ce59e0d5437caca4adf029fae5ad9933f40bb"
+    }
+  ]
+}
