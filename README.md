@@ -111,3 +111,7 @@ The administrator-only test catalog includes the byte-preserved RESUME-05 image 
 - SHA-256: `52c080acf6dff701547296536902e84198d9c34ec08a8f75001a48f7a7db1478`
 - Application address: `0x08020000`
 - Catalog visibility: `application-test`, `adminOnly: true`, `default: false`, `recommended: false`
+
+## Initial install via STM32 DFU
+
+[Download the Bennu B06 Combo BIN](dfu/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.bin) from [`dfu/`](dfu/), next to [`bootloaders/`](bootloaders/). This image contains GOHO Bootloader 1.1.0 and Bennu B06. For first install only: use core-board USB 1 in STM32 ROM DFU and write the BIN at `0x08000000`. Do not copy this Combo to the USB 2 update disk; that workflow uses an application-only BIN.

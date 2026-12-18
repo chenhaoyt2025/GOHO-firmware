@@ -410,7 +410,7 @@ All four images use the shared GOHO CORE TinyUSB backend and retain the standard
 
 | Product | Version | Status | Artifacts | Notes |
 |---|---|---|---|---|
-| Standard GOHO Bennu DFU Combo | B06 + RAM768 Duo bootloader 1.1.0 (ID 1) | TEST | [HEX](bennu/dfu-combo/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.hex) · [BIN](bennu/dfu-combo/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.bin) · [Artifact manifest](bennu/dfu-combo/manifest.json) | Packaged 2026-12-16 from existing verified images; no rebuild or hardware flash test. Not a default firmware. |
+| Standard GOHO Bennu DFU Combo | B06 + RAM768 Duo bootloader 1.1.0 (ID 1) | TEST | [HEX](dfu/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.hex) · [BIN](dfu/GOHO-BENNU-v0.4.0-B06-BL1.1.0-RAM768-DFU-COMBO-TEST.bin) · [Artifact manifest](dfu/manifest.json) | Packaged 2026-12-16 from existing verified images; no rebuild or hardware flash test. Not a default firmware. |
 
 For **STM32 ROM DFU on USB1** only, not the USB2 virtual disk. Prefer HEX;
 if using the BIN, its base address is \`0x08000000\`. The image ends at
