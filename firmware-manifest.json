@@ -1214,5 +1214,11 @@
       "recommended": false,
       "notes": "GOHO USB-TINYUSB-006 standard product candidate. Shared TinyUSB source was owner-reported hardware accepted on the standard modules; this 0.4.0B version-label rebuild was not independently reflashed. Admin test entry only; not recommended or stable."
     }
-  ]
+  ],
+  "spotykachX": {
+    "file": "spotykach-x/Spotykach-X-2026-09-03.bin",
+    "version": "2026-09-03",
+    "sizeBytes": 231732,
+    "sha256": "ce840d11fc58e34caaa7c93f30ae82fe5c06d5b3f34e69160c82a103bfb18f8b"
+  }
 }
