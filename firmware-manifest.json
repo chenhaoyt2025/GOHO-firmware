@@ -1220,5 +1220,11 @@
     "version": "2026-09-03",
     "sizeBytes": 231732,
     "sha256": "ce840d11fc58e34caaa7c93f30ae82fe5c06d5b3f34e69160c82a103bfb18f8b"
+  },
+  "spotykachXUsbAudioBeta": {
+    "file": "spotykach-x/usb-audio-beta/Spotykach-X-USB-Audio-DUPLEX03-beta.bin",
+    "version": "DUPLEX03-beta",
+    "sizeBytes": 238796,
+    "sha256": "81e925635032a58eaa58b1ea0180de5403482a897a0b30c96e3f0ae8fac6ae32"
   }
 }
